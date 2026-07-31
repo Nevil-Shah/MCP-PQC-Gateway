@@ -1,0 +1,6 @@
+pqcrypto==0.4.0
+cryptography>=46.0
+mcp[cli]>=1.28
+fastapi>=0.140
+uvicorn>=0.51
+requests>=2.32
