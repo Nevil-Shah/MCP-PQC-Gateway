@@ -33,3 +33,4 @@ Contributions, testing and feedback are welcome. Please open an issue or a pull 
 ## License
 
 Licensed under the [Apache License 2.0](LICENSE).
+Copyright 2026 Nevil Shah. See NOTICE.
